@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "position": "Software Engineer",
+    "department": "Engineering",
+    "salary": 85000,
+    "hire_date": "2020-05-15",
+    "location": "New York"
+  },
+  {
+    "id": 2,
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "jane.smith@example.com",
+    "position": "Product Manager",
+    "department": "Product",
+    "salary": 95000,
+    "hire_date": "2019-11-23",
+    "location": "San Francisco"
+  },
+  {
+    "id": 3,
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.johnson@example.com",
+    "position": "Marketing Specialist",
+    "department": "Marketing",
+    "salary": 70000,
+    "hire_date": "2021-03-10",
+    "location": "Los Angeles"
+  },
+  {
+    "id": 4,
+    "first_name": "Bob",
+    "last_name": "Brown",
+    "email": "bob.brown@example.com",
+    "position": "UX Designer",
+    "department": "Design",
+    "salary": 78000,
+    "hire_date": "2022-06-01",
+    "location": "Chicago"
+  },
+  {
+    "id": 5,
+    "first_name": "Charlie",
+    "last_name": "Davis",
+    "email": "charlie.davis@example.com",
+    "position": "Data Analyst",
+    "department": "Analytics",
+    "salary": 75000,
+    "hire_date": "2021-01-15",
+    "location": "Austin"
+  },
+  {
+    "id": 6,
+    "first_name": "David",
+    "last_name": "Martinez",
+    "email": "david.martinez@example.com",
+    "position": "Software Engineer",
+    "department": "Engineering",
+    "salary": 92000,
+    "hire_date": "2018-07-07",
+    "location": "Seattle"
+  },
+  {
+    "id": 7,
+    "first_name": "Eva",
+    "last_name": "Garcia",
+    "email": "eva.garcia@example.com",
+    "position": "HR Manager",
+    "department": "Human Resources",
+    "salary": 80000,
+    "hire_date": "2020-10-25",
+    "location": "Miami"
+  },
+  {
+    "id": 8,
+    "first_name": "Frank",
+    "last_name": "Wilson",
+    "email": "frank.wilson@example.com",
+    "position": "Sales Representative",
+    "department": "Sales",
+    "salary": 60000,
+    "hire_date": "2022-02-10",
+    "location": "Boston"
+  },
+  {
+    "id": 9,
+    "first_name": "Grace",
+    "last_name": "Miller",
+    "email": "grace.miller@example.com",
+    "position": "Customer Support Specialist",
+    "department": "Customer Support",
+    "salary": 55000,
+    "hire_date": "2023-01-08",
+    "location": "Denver"
+  },
+  {
+    "id": 10,
+    "first_name": "Henry",
+    "last_name": "Taylor",
+    "email": "henry.taylor@example.com",
+    "position": "Project Manager",
+    "department": "Operations",
+    "salary": 90000,
+    "hire_date": "2017-09-18",
+    "location": "Atlanta"
+  }
+]

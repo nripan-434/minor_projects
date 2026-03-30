@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .container{
+            background-color: bisque;
+            background-image: url('https://thvnext.bing.com/th/id/OIP.jjiXq6Fx7dj6gIej2ERmWQHaEo?w=306&h=191&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1');
+            background-size: cover;
+            padding: 20px;
+            width: 250px;
+            
+            border-radius: 9px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        h1{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+    </style>
+</head>
+<body>
+     <h1>Currency Converter</h1>
+    <div class="container">
+       
+    <input type="text" placeholder="enter amount" id="amount">
+    
+    <select name="" id="from" >
+        
+    
+
+    </select>
+    
+    <select name="" id="to">
+        
+    </select>
+     <button id="convert">Convert</button>
+    </div>
+    <div id="result">
+        
+    </div>
+
+    <script src="currency.js"></script>
+</body>
+</html>

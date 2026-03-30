@@ -1,0 +1,23 @@
+.cardcontainer{
+    margin-top: 20px;
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+
+
+.card{
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    transition: all 0.2s ease-in-out;
+}
+.card:hover{
+    box-shadow: 5px 5px 10px black;
+    
+}
+

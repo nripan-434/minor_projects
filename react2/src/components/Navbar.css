@@ -1,0 +1,41 @@
+/* .container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    min-height: 60px;
+   
+    align-items: center;
+    border-bottom: 1px solid black;
+    
+    padding: 8px;
+} */
+.links{
+    display: flex;
+    gap: 10px;
+   
+}
+li{
+    list-style: none;
+}
+h3{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.brandlogo{
+
+   height: 30%;
+   width: 70%;
+   
+}
+.btn{
+    padding: 7px;
+    border-radius: 9px;
+    width: 100px;
+    background-color: transparent;
+    transition: all 0.2s ease-in-out;
+}
+.btn:hover{
+    background-color:rgb(73, 240, 212) ;
+    box-shadow: 4px 5px 9px gray;
+}

@@ -1,0 +1,18 @@
+.outerbtn{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    padding: 7px;
+    border-radius: 9px;
+    width: 100px;
+    background-color: transparent;
+    transition: all 0.2s ease-in-out;
+}
+.btn:hover{
+    background-color:rgb(73, 240, 212) ;
+    box-shadow: 4px 5px 9px gray;
+}
